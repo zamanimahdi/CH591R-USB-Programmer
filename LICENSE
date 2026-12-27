@@ -1,0 +1,107 @@
+This repository has two parts with different terms:
+
+  A. WCH-Programmer.exe and the screenshots: proprietary, use only.
+  B. The microcontroller code in CH591R-USB: may be used and changed.
+
+================================================================================
+A. WCH-Programmer — Proprietary Software License
+================================================================================
+Copyright (c) 2026 zamanimahdi. All rights reserved.
+
+This program ("the Software") is proprietary. The compiled program published in
+this repository is made available to end users ONLY under the terms below. By
+downloading, copying, installing, or using the Software you accept these terms.
+If you do not accept them, do not use the Software.
+
+1. GRANT
+   You are granted a personal, non-exclusive, non-transferable, revocable license
+   to download and run the unmodified compiled Software on computers you own or
+   control, for your own use, free of charge.
+
+2. RESTRICTIONS — you may NOT:
+   a. redistribute, republish, mirror, resell, rent, lend, sublicense, or
+      otherwise make the Software or any copy of it available to any third party,
+      whether for a fee or free of charge;
+   b. modify, adapt, translate, or create derivative works of the Software;
+   c. decompile, disassemble, reverse engineer, or otherwise attempt to derive the
+      source code or internal design of the Software, except, and only to the exact
+      extent, that this restriction is prohibited by applicable mandatory law or is
+      expressly permitted by the license of a bundled third-party component (see
+      section 6);
+   d. remove, alter, or obscure any copyright, author, or other notice in the
+      Software or this repository;
+   e. use the name of the author to endorse or promote any product.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. All title, ownership, and intellectual
+   property rights in and to the Software remain with the author.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. Programming microcontrollers can
+   erase or brick devices; you use the Software entirely at your own risk.
+
+5. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+   OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE, INCLUDING DAMAGE TO ANY HARDWARE.
+
+6. THIRD-PARTY COMPONENTS
+   The program bundles third-party open-source components that remain under their
+   own licenses: Qt for Python / PySide6 (LGPL v3), libusb (LGPL v2.1), pyusb and
+   pyserial (BSD). Nothing in this license limits any right you are granted by
+   those licenses. In particular, you retain the rights the LGPL grants with
+   respect to the bundled libraries (including reverse engineering solely for
+   debugging your own modifications to them and relinking them). The restrictions
+   in section 2 apply to the author's own code and to the Software as a whole only
+   to the extent permitted by those third-party licenses.
+
+7. TERMINATION
+   This license terminates automatically if you breach any term. On termination you
+   must stop using and delete all copies of the Software.
+
+================================================================================
+B. Microcontroller code (folder CH591R-USB)
+================================================================================
+Copyright (c) 2026 zamanimahdi
+
+The files in CH591R-USB/User, build.ps1 and the built .hex file may be used, copied,
+changed and distributed, in source or binary form, also in commercial products, as
+long as this notice stays in the source files or in the documentation. They are
+provided "as is", without warranty of any kind; sections 4 and 5 above apply.
+
+Ld, RVMSIS, Startup and StdPeriphDriver are the SDK of the chip maker:
+Copyright (c) 2021 Nanjing Qinheng Microelectronics Co., Ltd. This software
+(modified or not) and binary are used for microcontrollers manufactured by Nanjing
+Qinheng Microelectronics.
+
+The way usb_boot.c starts the bootloader comes from ch32fun:
+
+MIT License
+
+Copyright (c) 2023-2024 CNLohr <lohr85@gmail.com>, et. al.
+Copyright (c) 2021 Nanjing Qinheng Microelectronics Co., Ltd.
+Copyright (c) 2023-2024 E. Brombaugh
+Copyright (c) 2023-2024 A. Mandera
+Copyright (c) 2005-2020 Rich Felker, et al.
+Copyright (c) 2013,2014 Michal Ludvig <michal@logix.cz>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
